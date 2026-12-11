@@ -1,0 +1,17 @@
+== PR #680 (49a): Roehrig c49.json @ 812a0aa plus Sparks delta.json @ 299d5c0, program A then program B
+counts 00,01,10,11 = [4397947596, 7212127346, 7211954490, 11504691990] sum 30326721422 stated [4397947596, 7212127346, 7211954490, 11504691990] match True
+RESULT A: products=458 pairs=105111 triples=16117020 violations=0 counts=[4397947596, 7212127346, 7211954490, 11504691990] PASS
+counts 00,01,10,11 = 4397947596,7212127346,7211954490,11504691990 sum 30326721422 match true
+RESULT B: products=458 pairs=105111 triples=16117020 violations=0 counts=[4397947596, 7212127346, 7211954490, 11504691990] PASS
+== growth rate (exact rationals; integer isqrt bracket)
+RESULT rate_check: total=30326721422 A(exact rationals)=True B(integer isqrt)=True beats_prev_1.567868436047630=True
+== red control dup
+RESULT A control dup: products=459 pairs=105570 triples=16222590 violations=1 counts=[4397953221, 7212127346, 7211954490, 11504691990] REFUSED
+RESULT B control dup: products=459 pairs=105570 triples=16222590 violations=1 counts=[4397953221, 7212127346, 7211954490, 11504691990] REFUSED
+== red control pendant
+RESULT A control pendant: products=458 pairs=105111 triples=16117020 violations=4331 counts=[4506030657, 7407048689, 7406872373, 11842314209] REFUSED
+RESULT B control pendant: products=458 pairs=105111 triples=16117020 violations=4331 counts=[4506030657, 7407048689, 7406872373, 11842314209] REFUSED
+== red control core
+RESULT A control core: products=458 pairs=105111 triples=16117020 violations=410 counts=[4397981546, 7212192074, 7211954490, 11504691990] REFUSED
+RESULT B control core: products=458 pairs=105111 triples=16117020 violations=410 counts=[4397981546, 7212192074, 7211954490, 11504691990] REFUSED
+RESULT: ALL CHECKS PASS (both programs: 458 products, every pair and multiset of three products, no containment, no shared member, no 3-sunflower, counts (4397947596, 7212127346, 7211954490, 11504691990) as stated; rate above 1.5678684781350837082; three red controls refused by both)
