@@ -1,0 +1,2 @@
+first bad [('pre', 0), ('leaf', 0, 655360, 0), ('leaf', 0, 2200097652776, 1), ('leaf', 0, 2201179783218, 2)]
+RESULT B FAIL (RED red2: must FAIL) slabs=48 leaves=78523 failures=78571 t in [0,4697]e-6 covers (q-1/2)/r<4697e-6:True precision 2^-120

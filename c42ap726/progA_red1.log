@@ -1,0 +1,2 @@
+rules {0: 1063, 1: 1206, 2: 10899, 3: 65354} first bad [('nxt', 2, 0), ('merge', 2, 2207613583592), ('nxt', 2, 0), ('tgt', 2, 0), ('cover', 2)]
+RESULT A FAIL (RED red1: must FAIL) slabs=48 leaves=78523 failures=5 t-range [0,4697]/1e6 target 4697

@@ -1,0 +1,2 @@
+rules {0: 1063, 1: 1207, 2: 10899, 3: 65354} first bad [('pre', 0), ('leaf', 0, 655360), ('leaf', 0, 2200097652776), ('leaf', 0, 2201179783218), ('leaf', 0, 144117389805092914)]
+RESULT A FAIL (RED red2: must FAIL) slabs=48 leaves=78523 failures=85511 t-range [0,4697]/1e6 target 4697

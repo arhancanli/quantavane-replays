@@ -1,0 +1,2 @@
+first bad []
+RESULT B PASS slabs=48 leaves=78523 failures=0 t in [0,4697]e-6 covers (q-1/2)/r<4697e-6:True precision 2^-120
