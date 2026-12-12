@@ -1,0 +1,6 @@
+sha256 20a81624fc4c0bd9325003fbad3c9da19c6df4307cdbf1361596e38565c4cc25
+N 27392 D = 2^50 shifts 54783 mass 1 exact
+argmax k (T(k)=sum H_i(D-H_{i-k})): [-1464, 1464]  peak T = 6614497664690337637561173027040751
+gap to 2nd largest T value: 3.512787e-07 (relative)
+exact value 6614497664690337637561173027040751 / 17361742620725829882898847100829696 = 0.38098120731234580427
+RESULT A REFUSED: value differs from the stated fraction

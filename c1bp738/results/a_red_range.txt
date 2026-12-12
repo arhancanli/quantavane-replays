@@ -1,0 +1,2 @@
+sha256 d2f2d638f8e5ea9a5c9e18e3723b594b5ee80e24aad81bea4ecd24c4739f8734
+RESULT A REFUSED: height outside [0, D]

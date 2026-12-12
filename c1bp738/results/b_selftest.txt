@@ -1,0 +1,2 @@
+selftest B: 150/150 Kronecker correlations == direct sums; 240 exact real-shift integrals <= grid max
+RESULT B SELFTEST PASS
