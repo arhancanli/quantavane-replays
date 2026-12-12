@@ -2,6 +2,8 @@
 # The one-command run (./run_all.sh) was stopped twice by the shared machine's memory governor, a watchdog that kills
 # the largest process of the lab when other jobs (Lean builds) hold memory. The same commands were therefore run in
 # pieces; every piece below ran the committed files (SHA-256 under '== code') unless marked otherwise.
+# Update 05:26: the committed prog_a.py (SHA-256 eb3fbbdb...) was re-run on the certificate in one piece, 05:17-05:26,
+# and passed 15/15 with 0 schema violations (Part 4 at the end). Every check below has now been run with the committed code.
 
 ## Part 1 (04:59-05:11): code hashes, certificate, self-tests, program A on the certificate
 #### part 1 START Sat Dec 12 04:59:54 +04 2026
@@ -116,5 +118,33 @@ control ctrl_claim RESULT B FAIL (2 primes, 45s)
 #### part 3b END Sat Dec 12 05:12:21 +04 2026
 
 ## Summary: self-tests 6/6 (A and B match brute force on three instances); program B PASS (11/11 residues, CRT
-## numerator equals the stated fraction); program A PASS (15/15, complete run 03:06; committed version 11/15 before the kill);
+## numerator equals the stated fraction); program A PASS (15/15 with the committed code, Part 4, 05:26; also 03:06);
 ## red controls refused 8/8 (A and B on ctrl_F, ctrl_asym, ctrl_W, ctrl_claim). Tracebacks: 0.
+
+## Part 4 (05:17-05:26): committed program A on the certificate, complete (one piece, foreground)
+#### part 4 START Sat Dec 12 05:17:16 +04 2026
+== code
+eb3fbbdbd20ae33878fb59572e92029f1b309cbcc5e5791d9fc9a8549218ce4d  prog_a.py
+A schema violations 0
+A p=2097143 N mod p=568084 target mod p=568084 ok  (19s)
+A p=2097133 N mod p=1825225 target mod p=1825225 ok  (37s)
+A p=2097131 N mod p=673967 target mod p=673967 ok  (56s)
+A p=2097097 N mod p=2012363 target mod p=2012363 ok  (76s)
+A p=2097091 N mod p=916057 target mod p=916057 ok  (268s)
+A p=2097083 N mod p=43438 target mod p=43438 ok  (285s)
+A p=2097047 N mod p=1847396 target mod p=1847396 ok  (300s)
+A p=2097041 N mod p=1121146 target mod p=1121146 ok  (316s)
+A p=2097031 N mod p=1620 target mod p=1620 ok  (331s)
+A p=2097023 N mod p=1431800 target mod p=1431800 ok  (346s)
+A p=2097013 N mod p=558820 target mod p=558820 ok  (457s)
+A p=2096993 N mod p=610831 target mod p=610831 ok  (473s)
+A p=2096987 N mod p=730623 target mod p=730623 ok  (488s)
+A p=2096971 N mod p=797390 target mod p=797390 ok  (505s)
+A p=2096959 N mod p=772002 target mod p=772002 ok  (522s)
+A N = 43133078093193858132940512814247320603077851983207056817218843229588995277024
+A c4 = 1347908690412308066654391025445228768846182874475220525538088850924656102407/44723324857499088630017415751205910180002103085636290898536363352672413155328
+A c4 ~ 3013883012291950177e-20
+A N equals claimed fraction: True; check primes 2096971,2096959: [797390, 772002]
+A c4 < 0.0301388301229196: True
+RESULT A PASS (15 primes, 522s)
+#### part 4 END Sat Dec 12 05:25:58 +04 2026 (exit code 0)
