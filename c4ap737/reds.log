@@ -1,0 +1,41 @@
+== B red tn_plus1
+row-level sync over 19,683 ordered triples: locked=630 violations=0 -> True
+RESULT progB red=tn_plus1 final_t=111483788297/50000000000 : PASS
+== B red tn_plus2
+row-level sync over 19,683 ordered triples: locked=630 violations=0 -> True
+stage 4: parts(s,v,1,2,Kpos,charpoly,vectors)=(True, True, True, True, True, False, False) chain=True log10(lamK_lo/target)=-1.935e-09
+RESULT progB red=tn_plus2 final_t=44593515319/20000000000 : REFUSED
+== B red s_up
+row-level sync over 19,683 ordered triples: locked=630 violations=0 -> True
+stage 1: parts(s,v,1,2,Kpos,charpoly,vectors)=(False, False, False, False, True, True, True) chain=True log10(lamK_lo/target)=1.889e-02
+RESULT progB red=s_up final_t=222967576593/100000000000 : REFUSED
+== B red v01_one
+row-level sync over 19,683 ordered triples: locked=630 violations=0 -> True
+stage 1: parts(s,v,1,2,Kpos,charpoly,vectors)=(True, True, True, True, True, True, False) chain=True log10(lamK_lo/target)=2.038e-09
+RESULT progB red=v01_one final_t=222967576593/100000000000 : REFUSED
+== B red vp1_one
+row-level sync over 19,683 ordered triples: locked=630 violations=0 -> True
+stage 1: parts(s,v,1,2,Kpos,charpoly,vectors)=(True, True, True, True, True, True, False) chain=True log10(lamK_lo/target)=2.038e-09
+RESULT progB red=vp1_one final_t=222967576593/100000000000 : REFUSED
+== B red thr2c5
+row-level sync over 19,683 ordered triples: locked=630 violations=120 -> False
+RESULT progB red=thr2c5 final_t=222967576593/100000000000 : REFUSED
+== A red s_up
+sync (locked triples: no 236, local score sums <= 0, threshold sums >= 1): True
+stage 1: z=2.0 t=1393333761/625000000 parts(s,v,1,2,Kpos,spec)=(False, False, False, False, True, True) chain=True log10 lam0/tgt=1.873e-02 lam0/lamm=1.148e+01 lam0/lamp=1.045e+00
+RESULT progA red=s_up final_t=1393333761/625000000 : REFUSED
+== A red v01_one
+sync (locked triples: no 236, local score sums <= 0, threshold sums >= 1): True
+stage 1: z=2.0 t=1393333761/625000000 parts(s,v,1,2,Kpos,spec)=(True, True, True, True, True, False) chain=True log10 lam0/tgt=-3.825e-01 lam0/lamm=1.109e+01 lam0/lamp=6.630e-01
+RESULT progA red=v01_one final_t=1393333761/625000000 : REFUSED
+== A red vp1_one
+sync (locked triples: no 236, local score sums <= 0, threshold sums >= 1): True
+stage 1: z=2.0 t=1393333761/625000000 parts(s,v,1,2,Kpos,spec)=(True, True, True, True, True, False) chain=True log10 lam0/tgt=2.037e-09 lam0/lamm=1.148e+01 lam0/lamp=-1.053e+01
+RESULT progA red=vp1_one final_t=1393333761/625000000 : REFUSED
+== A red thr2c5
+sync (locked triples: no 236, local score sums <= 0, threshold sums >= 1): False
+RESULT progA red=thr2c5 final_t=None : REFUSED
+== A red tn_plus2
+sync (locked triples: no 236, local score sums <= 0, threshold sums >= 1): True
+stage 4: z=2.22967576523 t=44593515319/20000000000 parts(s,v,1,2,Kpos,spec)=(True, True, True, True, True, False) chain=True log10 lam0/tgt=-1.934e-09 lam0/lamm=1.148e+01 lam0/lamp=1.045e+00
+RESULT progA red=tn_plus2 final_t=44593515319/20000000000 : REFUSED

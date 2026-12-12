@@ -1,0 +1,16 @@
+Solution.lean literals == certificate.json: True
+row-level sync over 19,683 ordered triples: locked=630 violations=0 -> True
+stage 1: parts(s,v,1,2,Kpos,charpoly,vectors)=(True, True, True, True, True, True, True) chain=True log10(lamK_lo/target)=2.038e-09
+   Kb1*2^64=[67981640336970363, 116834085683466075, 101401517432909410, 165239413567114718]
+   Kb2*2^64=[110318644155663964, 138992964969082336, 99692675938889383, 131086289840479180]
+stage 2: parts(s,v,1,2,Kpos,charpoly,vectors)=(True, True, True, True, True, True, True) chain=True log10(lamK_lo/target)=2.121e-09
+   Kb1*2^64=[78911428943239356, 135591390341299542, 117835889892008708, 191970558791181671]
+   Kb2*2^64=[128086068901174620, 161308864147012585, 115883176356267387, 152321158210809673]
+stage 3: parts(s,v,1,2,Kpos,charpoly,vectors)=(True, True, True, True, True, True, True) chain=True log10(lamK_lo/target)=2.755e-09
+   Kb1*2^64=[78928108177958545, 135620011761481648, 117860983274654871, 192011368753064417]
+   Kb2*2^64=[128113185792391600, 161342915440218103, 115907901048322995, 152353580204072895]
+stage 4: parts(s,v,1,2,Kpos,charpoly,vectors)=(True, True, True, True, True, True, True) chain=True log10(lamK_lo/target)=1.961e-09
+   Kb1*2^64=[78928131826384104, 135620052341965408, 117861018852997685, 192011426614952612]
+   Kb2*2^64=[128113224239713519, 161342963719371794, 115907936103930884, 152353626173193057]
+RESULT progB red=None final_t=222967576593/100000000000 : PASS
+~/quantavane-engine/.venv/bin/python -I progB.py $D/Solution.lean   1.11s user 0.02s system 46% cpu 2.438 total
