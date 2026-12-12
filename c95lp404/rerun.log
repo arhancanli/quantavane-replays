@@ -1,0 +1,23 @@
+Sat Dec 12 18:05:26 +04 2026
+aa4e9edfc71480aed83ff91c278e5bef2c5105f8c7da03266cec37116117aac6  /var/folders/qk/0lc9wn8s1cjb65x50t0gn3km0000gn/T//c95-58dd7e8d/instance_m15_den16_a.json
+293dec7719358e05e3e84385083738ff718f143cc67e5bdfb6cfbfde0eb7ec1d  /var/folders/qk/0lc9wn8s1cjb65x50t0gn3km0000gn/T//c95-58dd7e8d/ring_instance_distinct_pairs_n43.json
+2293c1afa379dba71fdc604b634cf988845ceac065e7a8145d5ef870cf5b05a3  /var/folders/qk/0lc9wn8s1cjb65x50t0gn3km0000gn/T//c95-58dd7e8d/ring_instance_n30.json
+RESULT seqA PASS
+RESULT seqB PASS
+RESULT ringA ring_instance_n30.json PASS
+RESULT ringB ring_instance_n30.json PASS
+RESULT ringA ring_instance_distinct_pairs_n43.json PASS
+RESULT ringB ring_instance_distinct_pairs_n43.json PASS
+--- reds (every line below must say FAIL)
+RESULT seqA red=claim FAIL
+RESULT seqB red=claim FAIL
+RESULT seqA red=perturb FAIL
+RESULT seqB red=perturb FAIL
+RESULT ringA ring_instance_n30.json red=dem FAIL
+RESULT ringB ring_instance_n30.json red=dem FAIL
+RESULT ringA ring_instance_n30.json FAIL
+RESULT ringB ring_instance_n30.json FAIL
+RESULT ringA ring_instance_n30.json FAIL
+RESULT ringB ring_instance_n30.json FAIL
+rc=0
+Sat Dec 12 18:06:55 +04 2026
