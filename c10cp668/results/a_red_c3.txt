@@ -1,0 +1,8 @@
+x0 in 1.399109005687123 1.399109005687123 width 5.169878828456423e-27
+c1 2.125220947829025 2.125220947829025 c2 -0.05221688898692216 -0.05221688898692216
+SIDE {'c1_gt_2': True, 'psi_minus_disc_neg': False, 'phi_minus_decr': True, 'c3_pos': True, 'D_pos_at_wmax': True, 'disc_H': True, 'c_over_2sqrt_r': True, 'tL': 0.86, 'phi(tL)>=5/2': True}
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/044766579674/scratchpad/c10c/prog_a.py", line 351, in <module>
+    print('SIDE', side); assert all(v for k, v in side.items() if k != 'tL')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,8 @@
+x0 in 1.399109005687123 1.399109005687123 width 5.169878828456423e-27
+c1 2.125220947829025 2.125220947829025 c2 -0.05221688898692216 -0.05221688898692216
+SIDE {'c1_gt_2': True, 'psi_minus_disc_neg': True, 'phi_minus_decr': True, 'c3_pos': True, 'D_pos_at_wmax': True, 'disc_H': True, 'c_over_2sqrt_r': True, 'tL': 1.1, 'phi(tL)>=5/2': True}
+1D {'cells_1d': 9779, 'min_psihat_lb': 0.11811555858815471, 'min_P_lb': 2.0792055676868097e-07, 'tail_psis2_lb': 0.953125, 'tail_Ps4_lb': 0.03789062499981341}
+2D cells {'split': 43783, 'ok_H': 33, 'ok': 46277, 'ok_I': 524} fails 0 []
+THEOREMS {'barrier_all': True, 'barrier_asym': True, 'E_all_ub': 0.38141267234906706, 'B_all_ub': 2.5138383821742183, 'xdelta_lb': 2.15554, 'max_Dn_9_to_1499': (2.845523054771979, 69), 'tail_blocks': 93, 'max_tail_bound': 2.831293968258014, 'THM1_all_n_le_1423/500': True, 'E_asym_ub': 1.1071694144709945, 'B_asym_ub': 3.375672220541857, 'limsup_ub': 2.793533277742518, 'linear_slope_ub_n_ge_401': 2.793533277742518, 'THM2': True}
+RESULT A PASS THM2 PASS 158 s
+~/quantavane-engine/.venv/bin/python -u -I prog_a.py --workers 8  460.70s user 3.08s system 293% cpu 2:37.92 total

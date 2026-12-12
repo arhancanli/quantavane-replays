@@ -1,0 +1,7 @@
+x0 in [1.3991090056864772, 1.3991090056879325] c1 2.125220947818845 2.1252209478394977 c2 -0.05221688905710354 -0.05221688891650444
+SIDE {'c1_gt_2': np.True_, 'psi_minus_disc_neg': np.False_, 'phi_minus_decr': np.True_, 'D_pos_wmax': np.True_}
+Traceback (most recent call last):
+  File "prog_b.py", line 312, in <module>
+    print('SIDE', side); assert all(side.values())
+                                ^^^^^^^^^^^^^^^^^^
+AssertionError

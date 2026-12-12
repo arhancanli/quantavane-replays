@@ -1,0 +1,4 @@
+x0 in [1.3991090056864772, 1.3991090056879325] c1 2.125220947818845 2.1252209478394977 c2 -0.05221688905710354 -0.05221688891650444
+SIDE {'c1_gt_2': np.True_, 'psi_minus_disc_neg': np.True_, 'phi_minus_decr': np.True_, 'D_pos_wmax': np.True_}
+THEOREMS {'barrier_all': True, 'E_all': np.float64(0.38143485378978076), 'B_all': 2.513838382174219, 'xdelta': 2.155517578125, 'max_Dn_9_2999': (np.float64(2.8455257213323284), 69), 'max_tail': np.float64(2.8286803117515587), 'THM1': False, 'barrier_asym': True, 'E_asym': np.float64(1.1071930113823758), 'limsup': np.float64(2.7935332743078214), 'slope_n_ge_401': np.float64(2.793533274307981), 'THM2': True}
+RESULT B FAIL (theorems only)

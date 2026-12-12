@@ -1,0 +1,11 @@
+x0 in 1.424886929013739 1.424886929013739 width 5.169878828456423e-27
+c1 2.2585044226769537 2.2585044226769537 c2 0.16813587263579446 0.16813587263579446
+SIDE {'c1_gt_2': True, 'psi_minus_disc_neg': True, 'phi_minus_decr': True, 'c3_pos': True, 'D_pos_at_wmax': True, 'disc_H': True, 'c_over_2sqrt_r': True, 'tL': 1.12, 'phi(tL)>=5/2': True}
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/044766579674/scratchpad/c10c/prog_a.py", line 352, in <module>
+    print('1D', oned(), flush=True)
+                ^^^^^^
+  File "/private/tmp/claude-501/s/044766579674/scratchpad/c10c/prog_a.py", line 212, in oned
+    assert t2 - t1 > F(1, 10**12), ('1D fail', t1, t2)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('1D fail', Fraction(3402823669209066681675410037227888857181, 425352958651173079329218259289710264320), Fraction(8, 1))
