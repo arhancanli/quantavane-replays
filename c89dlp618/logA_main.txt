@@ -1,0 +1,12 @@
+types 170 flags 13226 max|Gram| 29073385956446105
+candidates 133632 classes 12346
+progress 0 0.0
+progress 2000 61.4
+progress 4000 116.6
+progress 6000 175.2
+progress 8000 247.4
+progress 10000 316.8
+progress 12000 371.2
+sum of excess 660054890858414853396
+hosts 12346 min excess 95814720/4032000000000000000 = 33269/1400000000000000 ~ 2.376357e-11; sorted-excess sha 16691e8d9e14429b; negatives 0
+RESULT A_HOSTS PASS L=19779979e-11 gamma=982563e-4 hosts=12346 min=95814720
