@@ -25,7 +25,7 @@ THM1 = every $n$ has $D_n \le 1423/500$; THM2 = the asymptotic statement. Note: 
 (599/935, a design gap in B, not in the paper); B now cuts the tail as pieces 16..64 by 1, dyadic to $2^{30}$, and $[2^{30},\infty)$.
 
 **Red controls, REFUSED by both programs:** target 1422/500; $\gamma \times 1.01$; $c_3 = 1$; $d_1 = 13/25$.
-Logs: results/a_red_*.txt, results/b_red_*.txt. B red d1 (d_1 = 13/25): run started 09:17 12 Dec, not finished at commit time (A refused it).
+Logs: results/a_red_*.txt, results/b_red_*.txt. B red d1 (d_1 = 13/25): NO VERDICT. B never reached a RESULT line: first run (09:17) ended after 36+ min with an empty log; a foreground rerun (12 Dec 10:0x) was stopped by a 450 s alarm inside the 1D cover stage (the full main run takes 294 s). A refused it.
 
 **Not covered:** Section 2's lemmas are checked by hand only, not formalised; the authors' Lean files and verifiers were not
 run; Theorems 3 and 4 were not replayed.

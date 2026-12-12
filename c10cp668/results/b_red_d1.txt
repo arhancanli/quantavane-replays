@@ -1,0 +1,3 @@
+x0 in [1.4248869290135189, 1.4248869290138828] c1 2.2585044226739948 2.258504422679779 c2 0.16813587261536742 0.16813587265617172
+SIDE {'c1_gt_2': np.True_, 'psi_minus_disc_neg': np.True_, 'phi_minus_decr': np.True_, 'D_pos_wmax': np.True_}
+# NO VERDICT: run killed by its own 450 s alarm (perl alarm, rerun 12 Dec 2026 10:05 +0400, load ~25); last stage printed = SIDE; the 1D cover had not finished (full main run takes 294 s). The first run (09:17, pid 91213) ended after 36+ min with an empty log. A refused d1 (results/a_red_d1.txt).
