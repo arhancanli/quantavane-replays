@@ -1,0 +1,8 @@
+main A: RESULT A PASS
+main B: RESULT B PASS
+red count: RESULT A FAIL | RESULT B FAIL | A fails: 1, B fails: 1
+red V: RESULT A FAIL | RESULT B FAIL | A fails: 1, B fails: 1
+red triple: RESULT A FAIL | RESULT B FAIL | A fails: 1, B fails: 1
+red budget: RESULT A FAIL | RESULT B FAIL | A fails: 1, B fails: 1
+red thresh: RESULT A FAIL | RESULT B FAIL | A fails: 6, B fails: 3
+rc=0

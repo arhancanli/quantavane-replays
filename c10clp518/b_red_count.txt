@@ -1,0 +1,26 @@
+PASS count invariant under support/signs 
+PASS counts s<7 zero 
+FAIL counts s=7..13 [128, 64, 320, 176, 536, 316, 756]
+PASS V(0) invariant 
+PASS V(1) invariant 
+PASS V(2) invariant 
+PASS V(3) invariant 
+PASS V(4) invariant 
+PASS V(5) invariant 
+PASS V(6) invariant 
+PASS V(7) invariant 
+PASS V(8) invariant 
+PASS V(9) invariant 
+PASS V(10) invariant 
+PASS V(11) invariant 
+PASS V(12) invariant 
+PASS V(13) invariant 
+PASS V(d) table [756, 316, 316, 136, 136, 40, 40, 40, 40, 136, 136, 316, 316, 756]
+configs 560 max triples (2, 8, 44) min168 168 min228 228
+PASS triple bounds (2, 8, 44)
+PASS shares >= 168 168
+PASS shares >= 228 228
+largest bound 8104 budget 8192
+PASS every bound < budget 
+PASS control: Hamming n=8 covers all 256 signings 256/256
+RESULT B FAIL

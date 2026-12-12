@@ -1,0 +1,15 @@
+FAIL counts s<7 are 0 
+FAIL counts s=7..13 [128, 576, 320, 896, 536, 1196, 756]
+FAIL non-full max = 536 (s=11) 1196
+PASS V(d) table [756, 316, 316, 136, 136, 40, 40, 40, 40, 136, 136, 316, 316, 756]
+PASS V(13)=|B| full 
+light value 40
+triple configs 560 max {'all_light': 2, 'one136': 8, 'all136': 44} min168 168 min228 228
+PASS triple bounds {'all_light': 2, 'one136': 8, 'all136': 44}
+PASS shares >= 168 168
+PASS shares >= 228 228
+largest bound (15548, 0, 'n<=5') budget 8192
+FAIL n<=5 bound 8068 
+FAIL k>=2 max 8104 
+FAIL every bound < budget 
+RESULT A FAIL
