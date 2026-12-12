@@ -1,0 +1,22 @@
+decode: scale=900977028304493634426077184000000000 blocks=19 shells=108 rows=95205
+single==K True  bound==B True  total==G True  sameSums True  scale>0 True
+block 0: depth=25 pts=25 rows=94028 good=False check=False (6.1 s)
+block 1: depth=9 pts=9 rows=40 good=True check=True (0.0 s)
+block 2: depth=9 pts=9 rows=33 good=True check=True (0.0 s)
+block 3: depth=3 pts=3 rows=4 good=True check=True (0.0 s)
+block 4: depth=3 pts=3 rows=4 good=True check=True (0.0 s)
+block 5: depth=3 pts=3 rows=4 good=True check=True (0.0 s)
+block 6: depth=3 pts=3 rows=4 good=True check=True (0.0 s)
+block 7: depth=3 pts=3 rows=4 good=True check=True (0.0 s)
+block 8: depth=3 pts=3 rows=4 good=True check=True (0.0 s)
+block 9: depth=10 pts=10 rows=458 good=True check=True (0.0 s)
+block 10: depth=10 pts=10 rows=466 good=True check=True (0.0 s)
+block 11: depth=5 pts=5 rows=12 good=True check=True (0.0 s)
+block 12: depth=5 pts=5 rows=12 good=True check=True (0.0 s)
+block 13: depth=9 pts=9 rows=40 good=True check=True (0.0 s)
+block 14: depth=5 pts=5 rows=12 good=True check=True (0.0 s)
+block 15: depth=9 pts=9 rows=40 good=True check=True (0.0 s)
+block 16: depth=7 pts=7 rows=24 good=True check=True (0.0 s)
+block 17: depth=5 pts=5 rows=12 good=True check=True (0.0 s)
+block 18: depth=3 pts=3 rows=4 good=True check=True (0.0 s)
+RESULT A-finite FAIL red=tri 8 s

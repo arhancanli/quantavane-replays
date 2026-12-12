@@ -1,0 +1,5 @@
+shells=108 G check sum w = True; r in [0.00097656250, [2.9714825 +/- 3.09e-8]]; sum|w|=8.0923e+18
+tail: t >= T=8192: H >= [-9.7793758e+16 +/- 4.93e+8] > A=-105841348103372384
+cover [0,8192) of [0,8192]: intervals=68474 bisections=30141; least certified margin [5.11960e+10 +/- 4.03e+4] at t~3.904296875
+bracket: True
+RESULT B-axis PASS red=none 287 s

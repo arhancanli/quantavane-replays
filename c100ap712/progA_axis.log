@@ -1,0 +1,4 @@
+shells=108 setup=True table validate=True (1 s)
+cells checked=12288 subdivisions=86217 first failing cell=None min endpoint slack/factor=2.641891e+14
+bracket 0.549921200356063 < cutoff < 0.549921200356064: True
+RESULT A-axis PASS red=none 77 s
