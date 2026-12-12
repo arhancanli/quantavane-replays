@@ -1,0 +1,7 @@
+sha256 a266e8a79d8a46e73360fc0cb8c5f239db3451f04dd73bf5c54d3aa6e8d8ed5d
+N 6848 D = 2^60 shifts 13695 mass 1 exact
+argmax k (T(k)=sum H_i(D-H_{i-k})): [-1436]  peak T = 1733375977963389913502033267322243313437
+gap to 2nd largest T value: 3.367166e-20 (relative)
+exact value 1733375977963389913502033267322243313437 / 4551276657567551948822635374399899828224 = 0.38085489157888274825
+stated fraction: EQUAL; stated decimal >= value; decimal is the 18-digit ceiling: True
+RESULT A PASS
