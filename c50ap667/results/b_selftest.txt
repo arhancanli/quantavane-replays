@@ -1,0 +1,3 @@
+Theorem 2.1 statevector, 40 random 6-qubit graphs: max |exact - closed form| = 9.99e-16, bound (b) violations = 0
+kernel: max |F_phi - (pi/4) s 2F1(1/2,1/2;2;s^2)|, |mass-1| = 1.29e-14 ; F_0 grid 72 vs 96: 3.55e-15
+SELFTEST PASS

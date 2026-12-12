@@ -1,0 +1,12 @@
+PASS kappa=1: w_1(u) = 1, w_3..9 = 0
+PASS kappa=1: c_1(u) = 8/(3 pi)
+PASS kappa=1: c_0(theta) = pi^2/16
+PASS c_1(phi) = pi/4
+PASS sum_p b_{2,p} increases toward 1 (60 terms: 0.997227)
+PASS Parseval u kappa=4/5: sum_{l<=48} w_l = 1.0000000000 <= 1
+PASS Parseval th kappa=4/5: sum_{l<=48} w_l = 0.9997957201 <= 1
+PASS Parseval u kappa=7/10: sum_{l<=48} w_l = 1.0000000000 <= 1
+PASS Parseval th kappa=7/10: sum_{l<=48} w_l = 0.9997956399 <= 1
+PASS pi bracket width < 1e-70
+PASS exp(-1/10) bracket (true 0.904837418035959573164...)
+SELFTEST 11/11

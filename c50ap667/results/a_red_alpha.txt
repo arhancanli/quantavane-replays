@@ -1,0 +1,8 @@
+mode=general kappa=4/5 sin^2psi=784/2809 lambda=79/1000 alpha=777/1250 (0.62160000) cusp=True K=48 R=110
+c_odd(u)  : 0.84673589 0.08562293 0.02769345 0.01287213 0.00718726 0.00448732  sum_{k<=26} 0.99492722
+c_even(th): 0.68338219 0.15914855 0.05335011 0.02666756 0.01595834 0.01060034  sum_{k<=26} 0.97898595
+c_odd(phi): 0.78539816 0.09817477 0.03681554 0.01917476 0.01174454 0.00792756
+omitted mass bounds (K=48): u 2.063e-03 th 1.145e-02 phi 1.036e-02
+point curve min R_lb = 0.62156637 at s = -0.6747 (grid 1/2000 on [-1,0.33] + 1e-4 on [-0.69,-0.65])
+tiles I/II/III = 0/0/0; smallest certified ratio on a tile = 0.00000000 on x in [0.000000, 0.000000]
+RESULT FAIL: bound 777/1250 not certified; first failing tile ('I', 0.3333333333333333, 0.33333333348855376)

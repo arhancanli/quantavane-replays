@@ -1,0 +1,2 @@
+mode=iso alpha=0.62125000: min R_lb over 45 points in [-0.9, 0.3] = 0.62126480 at s = -0.6600
+RESULT PASS: min sampled R_lb = 0.62126480 >= 0.62125000
