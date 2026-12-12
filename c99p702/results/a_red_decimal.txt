@@ -1,0 +1,9 @@
+PASS (M6+126 f6)/127 = 1785064249/377952
+PASS 599302/127 < (M6+126 f6)/127
+PASS max/13440 = claimed fraction
+PASS fraction is in lowest terms as written
+FAIL 0.35141309 < value < 0.35141310
+PASS value < previous 1189/3360
+PASS 57/160 = 4788/13440 (max H4 line of REPRODUCING step 5)
+value = 1785064249/5079674880; 13440 V2 bound = 1785064249/377952; previous - new = 1782209/725667840
+RESULT A FAIL

@@ -1,0 +1,9 @@
+roots of h in F8 checked; singular affine points: 0
+N_r: {1: 6, 2: 6, 3: 9, 4: 10, 5: 36, 6: 87, 7: 90, 8: 274}
+L-poly fit from N1,N2 predicts N_r: {1: 6, 2: 6, 3: 9, 4: 10, 5: 36, 6: 87, 7: 90, 8: 274, 9: 513, 10: 1086} ; counted agree for r<=8: True
+places of degree d (d<=10, from the L-polynomial): {1: 6, 2: 0, 3: 1, 4: 1, 5: 6, 6: 13, 7: 12, 8: 33, 9: 56, 10: 105}
+characters 31, sum deg f_chi = 594, g(k) = 330
+d = 84, A = 1762, bound = 49152/154187 = 0.31878173905711893; minus Feng2026: 0.000982835265; minus MXX2026: 0.001002161787
+Q8: 32/(16*2) = 1 place(s) above P4; deg-10 places above deg-5 places: 6*32/2 = 96; |T_k| = 6*32 = 192
+checks: [True, True, True, True, True, True, True, True, True, True]
+RESULT A ALL PASS

@@ -1,0 +1,17 @@
+H v=3 all=1 K=1 notK=0 tight=1 viol=0 maxexcess=0
+H v=4 all=0 K=0 notK=0 tight=0 viol=0 maxexcess=None
+H v=5 all=15 K=15 notK=0 tight=0 viol=0 maxexcess=-9
+H v=6 all=160 K=160 notK=0 tight=10 viol=0 maxexcess=0
+H v=7 all=4125 K=3675 notK=450 tight=0 viol=0 maxexcess=-1
+H v=8 all=193200 K=155400 notK=37800 tight=0 viol=0 maxexcess=-1
+S N=42 sets=1159028 viol=0 notK=0 bridgefail=0 min(6n-5c-13tau)=0 min(13h-7|A|)=5
+S minh |A|=1 h=1
+S minh |A|=2 h=2
+S minh |A|=3 h=2
+S minh |A|=4 h=3
+S minh |A|=5 h=4
+S minh |A|=6 h=4
+S minh |A|=7 h=5
+S minh |A|=8 h=5
+S minh |A|=9 h=6
+RESULT B done 88.5 s

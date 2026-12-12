@@ -1,0 +1,11 @@
+PASS (M6+126 f6)/127 = 1785064249/377952
+PASS 599302/127 < (M6+126 f6)/127
+PASS max/13440 = claimed fraction
+PASS fraction is in lowest terms as written
+PASS 0.35141309 < value < 0.35141310
+PASS value < previous 1189/3360
+PASS 57/160 = 4788/13440 (max H4 line of REPRODUCING step 5)
+value = 1785064249/5079674880; 13440 V2 bound = 1785064249/377952; previous - new = 1782209/725667840
+manifest sha256 8cadeb31a4489446e08a853f2237e7f354d2142a7814111d726a15295354eb4a
+Part 0 (A, hashlib): 1512 files listed, 0 mismatches
+RESULT A ALL PASS

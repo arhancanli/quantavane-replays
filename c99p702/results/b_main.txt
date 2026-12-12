@@ -1,0 +1,7 @@
+PASS K7 bound = 1785064249/377952 (stated 1785064249/377952)
+PASS 599302/127 smaller
+PASS bound/13440 equals stated fraction
+PASS decimal 0.35141309063465101136...
+PASS below 1189/3360
+Part 0 (B, shasum -c): 1512 lines, 1512 OK, rc=0
+RESULT B ALL PASS

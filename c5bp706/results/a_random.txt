@@ -1,0 +1,6 @@
+S N=3 sets=4 viol=0 notK=0 bridgefail=0 min(6n-5c-13tau)=0 min(13h-7|A|)=5
+S minh |A|=1 h=1 example=[0]
+S minh |A|=2 h=2 example=[0, 1]
+S minh |A|=3 h=2 example=[0, 1, 2]
+R trials=40 (v=9..13, seed 1) max excess over all prefixes=0
+RESULT A done 110.1 s
