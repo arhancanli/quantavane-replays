@@ -1,0 +1,56 @@
+== A red nobc
+A Lemma2.2 PASS bad=0 max_min(sumhi,sumlo)_by_start=[((0, 0, 1), 0), ((0, 1, 0), 0), ((0, 1, 1), 0), ((1, 0, 0), 0), ((1, 0, 1), 0), ((1, 1, 0), 0)]
+A Lemma2.4 PASS witnesses=0 (blocker_class=None)
+A Lemma2.5 PASS counterexamples=0
+A RESULT chain=[2.0, 2.22932962459, 2.229670441576, 2.229670924169, 2.229670924852, 2.229670924853] certified Lambda > 2.229670924853 target 2.229671139787: FAIL
+== B red nobc
+B Lemma2.2 PASS bad_cells=0
+B Lemma2.4 PASS hits=0
+B Lemma2.5 PASS count=0
+B RESULT chain=[2000000000000, 2229329624590, 2229670441576, 2229670924169, 2229670924852, 2229670924853] certified Lambda > 2229670924853e-12 target 2229671139787e-12: FAIL
+== A red blk0
+A Lemma2.2 FAIL bad=6 max_min(sumhi,sumlo)_by_start=[((0, 0, 1), 0), ((0, 1, 0), 0), ((0, 1, 1), 0), ((1, 0, 0), 0), ((1, 0, 1), 0), ((1, 1, 0), 0)]
+A Lemma2.4 PASS witnesses=0 (blocker_class=[1, 0, 1, 0])
+A Lemma2.5 PASS counterexamples=0
+A RESULT sync FAIL (no bound is certified)
+== B red blk0
+B Lemma2.2 FAIL bad_cells=6
+B Lemma2.4 PASS hits=0
+B Lemma2.5 PASS count=0
+B RESULT sync FAIL (nothing certified)
+== A red occ10
+A Lemma2.2 PASS bad=0 max_min(sumhi,sumlo)_by_start=[((0, 0, 1), 0), ((0, 1, 0), 0), ((0, 1, 1), 0), ((1, 0, 0), 0), ((1, 0, 1), 0), ((1, 1, 0), 0)]
+A Lemma2.4 PASS witnesses=0 (blocker_class=[1, 0, 1, 0])
+A Lemma2.5 FAIL counterexamples=18
+A RESULT sync FAIL (no bound is certified)
+== B red occ10
+B Lemma2.2 PASS bad_cells=0
+B Lemma2.4 PASS hits=0
+B Lemma2.5 FAIL count=18
+B RESULT sync FAIL (nothing certified)
+== A red l0
+A Lemma2.2 FAIL bad=3 max_min(sumhi,sumlo)_by_start=[((0, 0, 1), 3), ((0, 1, 0), 3), ((0, 1, 1), 0), ((1, 0, 0), 3), ((1, 0, 1), 0), ((1, 1, 0), 0)]
+A Lemma2.4 PASS witnesses=0 (blocker_class=[1, 0, 1, 0])
+A Lemma2.5 PASS counterexamples=0
+A RESULT sync FAIL (no bound is certified)
+== B red l0
+B Lemma2.2 FAIL bad_cells=3
+B Lemma2.4 PASS hits=0
+B Lemma2.5 PASS count=0
+B RESULT sync FAIL (nothing certified)
+== A red tgt
+A Lemma2.2 PASS bad=0 max_min(sumhi,sumlo)_by_start=[((0, 0, 1), 0), ((0, 1, 0), 0), ((0, 1, 1), 0), ((1, 0, 0), 0), ((1, 0, 1), 0), ((1, 1, 0), 0)]
+A Lemma2.4 PASS witnesses=0 (blocker_class=[1, 0, 1, 0])
+A Lemma2.5 PASS counterexamples=0
+A RESULT chain=[2.0, 2.229329838184, 2.229670656506, 2.229671139102, 2.229671139786, 2.229671139787] certified Lambda > 2.229671139787 target 2.229671139788: FAIL
+== B red tgt
+B Lemma2.2 PASS bad_cells=0
+B Lemma2.4 PASS hits=0
+B Lemma2.5 PASS count=0
+B RESULT chain=[2000000000000, 2229329838184, 2229670656507, 2229671139102, 2229671139786, 2229671139787] certified Lambda > 2229671139787e-12 target 2229671139788e-12: FAIL
+== A bc 1,1,1,1
+A Lemma2.4 FAIL witnesses=30 (blocker_class=[1, 1, 1, 1])
+A RESULT sync FAIL (no bound is certified)
+== B bc 1,1,1,1
+B Lemma2.4 FAIL hits=426
+B RESULT sync FAIL (nothing certified)
