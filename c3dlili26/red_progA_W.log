@@ -1,0 +1,29 @@
+FAIL seed (W+W) mod 12 = Z12
+FAIL seed (W-W) mod 12 = Z12 minus 6
+FAIL Delta as printed
+FAIL Lemma 2.1 j=1
+FAIL Lemma 2.1 j=2
+FAIL Lemma 2.1 j=3
+FAIL Lemma 2.1 j=4
+FAIL Lemma 2.1 j=5
+FAIL transition table (2.6)
+FAIL t0=1, t1=11
+FAIL recurrence t_{j+2}=13t_{j+1}-16t_j (automaton)
+FAIL t_j < 11.6234^j < lambda^j (j<200)
+FAIL (K,d)=(2,1) Lemma 2.5 |(R+R) mod q| = q
+instance K=2 d=1 q=300 |A|=120 |A+A|=1057 |A-A|=1155 modsum=284 moddiff=300
+FAIL (K,d)=(2,2) Lemma 2.5 |(R+R) mod q| = q
+instance K=2 d=2 q=3600 |A|=864 |A+A|=12801 |A-A|=14147 modsum=3280 moddiff=3600
+FAIL (K,d)=(2,3) Lemma 2.5 |(R+R) mod q| = q
+instance K=2 d=3 q=43200 |A|=6912 |A+A|=150468 |A-A|=171607 modsum=38000 moddiff=43200
+FAIL (K,d)=(2,4) Lemma 2.5 |(R+R) mod q| = q
+instance K=2 d=4 q=518400 |A|=62208 |A+A|=1752255 |A-A|=2064637 modsum=440752 moddiff=518400
+FAIL (K,d)=(4,1) Lemma 2.5 |(R+R) mod q| = q
+instance K=4 d=1 q=3468 |A|=408 |A+A|=11587 |A-A|=13033 modsum=3212 moddiff=3468
+FAIL (K,d)=(4,2) Lemma 2.5 |(R+R) mod q| = q
+instance K=4 d=2 q=41616 |A|=2592 |A+A|=133312 |A-A|=161275 modsum=36496 moddiff=41616
+FAIL (K,d)=(6,1) Lemma 2.5 |(R+R) mod q| = q
+instance K=6 d=1 q=50700 |A|=1560 |A+A|=166136 |A-A|=189313 modsum=46604 moddiff=50700
+FAIL chain at K = 2
+FAIL final chain C(A_K) > target for even K <= 400
+RESULT progA FAIL red=W fails=20

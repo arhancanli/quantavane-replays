@@ -1,0 +1,10 @@
+instance K=2 d=1 q=300 |A|=120 |A+A|=1109 |A-A|=1105 modsum=300 moddiff=284
+instance K=2 d=2 q=3600 |A|=864 |A+A|=13859 |A-A|=13125 modsum=3600 moddiff=3328
+instance K=2 d=3 q=43200 |A|=6912 |A+A|=169476 |A-A|=155731 modsum=43200 moddiff=39152
+instance K=2 d=4 q=518400 |A|=62208 |A+A|=2052076 |A-A|=1837449 modsum=518400 moddiff=460912
+instance K=4 d=1 q=3468 |A|=408 |A+A|=12240 |A-A|=12185 modsum=3468 moddiff=3212
+instance K=4 d=2 q=41616 |A|=2592 |A+A|=151379 |A-A|=146155 modsum=41616 moddiff=37264
+instance K=6 d=1 q=50700 |A|=1560 |A+A|=176978 |A-A|=176545 modsum=50700 moddiff=46604
+FAIL chain at K = 2
+FAIL final chain C(A_K) > target for even K <= 400
+RESULT progA FAIL red=target fails=1

@@ -1,0 +1,36 @@
+carry sets reached: [[-1, 0], [0], [0, 1]]
+FAIL K=2 |I|, I=-I
+FAIL K=2 I+I = Z_Q
+FAIL K=2 outside I in B+B, B-B
+FAIL K=4 |I|, I=-I
+FAIL K=4 I+I = Z_Q
+FAIL K=4 outside I in B+B, B-B
+FAIL K=6 |I|, I=-I
+FAIL K=6 I+I = Z_Q
+FAIL K=6 outside I in B+B, B-B
+FAIL K=8 |I|, I=-I
+FAIL K=8 I+I = Z_Q
+FAIL K=8 outside I in B+B, B-B
+FAIL (K,d)=(2,1) Lemma 2.5
+FAIL (K,d)=(2,1) Lemma 2.6 284 vs 283
+instance K=2 d=1 |A|=108 |A+A|=958 |A-A|=1079 C(A)=0.94832327
+FAIL (K,d)=(2,2) Lemma 2.5
+FAIL (K,d)=(2,2) Lemma 2.6 3328 vs 3311
+instance K=2 d=2 |A|=792 |A+A|=12134 |A-A|=13027 C(A)=0.9746403
+FAIL (K,d)=(2,3) Lemma 2.5
+FAIL (K,d)=(2,3) Lemma 2.6 39152 vs 38899
+instance K=2 d=3 |A|=6480 |A+A|=148890 |A-A|=155367 C(A)=0.98659699
+FAIL (K,d)=(4,1) Lemma 2.5
+FAIL (K,d)=(4,1) Lemma 2.6 3212 vs 3211
+instance K=4 d=1 |A|=396 |A+A|=11621 |A-A|=12139 C(A)=0.98725895
+FAIL (K,d)=(4,2) Lemma 2.5
+FAIL (K,d)=(4,2) Lemma 2.6 37264 vs 37247
+instance K=4 d=2 |A|=2520 |A+A|=143328 |A-A|=144961 C(A)=0.99720423
+FAIL (K,d)=(6,1) Lemma 2.5
+FAIL (K,d)=(6,1) Lemma 2.6 46604 vs 46603
+instance K=6 d=1 |A|=1548 |A+A|=174403 |A-A|=176339 C(A)=0.99766874
+FAIL (K,d)=(8,1) Lemma 2.5
+FAIL (K,d)=(8,1) Lemma 2.6 727052 vs 727051
+instance K=8 d=1 |A|=6156 |A+A|=2744907 |A-A|=2751219 C(A)=0.99962361
+min margin over even K <= 400: [0.006362349364333028046167335890965338585975078757651407834, 0.006362349364333028046167335890965338585975078757651407834] at K=400
+RESULT progB FAIL red=H fails=26

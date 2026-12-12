@@ -1,0 +1,6 @@
+progA red=h3: FAIL h5 from (4.1) equals the printed polynomial | RESULT progA FAIL red=h3 fails=8
+progB red=h3: FAIL c2 = -2.0e+01 = 0 (second derivative of phi at 0 vanishes) | RESULT progB FAIL red=h3 fails=2
+progA red=coef: FAIL phi''''(0) = 38400 sqrt2  [got 76016*sqrt(2)] | RESULT progA FAIL red=coef fails=1
+progB red=coef: FAIL c4 = 2262.741699785 vs claim 4479.285756556 (fourth derivative 38400 sqrt2, divided by 24) | RESULT progB FAIL red=coef fails=1
+progA red=sign: FAIL eta^4 coefficient 1600*sqrt(2) > 0, i.e. B_K(f_eta,f_eta) > B_K(f_0,f_0) for small eta | RESULT progA FAIL red=sign fails=1
+progB red=sign: FAIL c4 > 0: B_K(f_eta,f_eta) > B_K(f_0,f_0) for all small enough eta | RESULT progB FAIL red=sign fails=1

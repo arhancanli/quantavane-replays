@@ -1,0 +1,10 @@
+progA red=W: FAIL seed (W+W) mod 12 = Z12 | RESULT progA FAIL red=W fails=20
+progB red=W: FAIL seed sum | RESULT progB FAIL red=W fails=20
+progA red=rec: FAIL recurrence t_{j+2}=13t_{j+1}-16t_j (automaton) | RESULT progA FAIL red=rec fails=5
+progB red=rec: FAIL recurrence (2.3) on DP values | RESULT progB FAIL red=rec fails=1
+progA red=H: FAIL K=2 |I| = 2s-1 | RESULT progA FAIL red=H fails=26
+progB red=H: FAIL K=2 |I|, I=-I | RESULT progB FAIL red=H fails=26
+progA red=d21: FAIL (31/32)^21 < 1/2 | RESULT progA FAIL red=d21 fails=2
+progB red=d21: FAIL (31/32)^21 < 1/2 (interval) | RESULT progB FAIL red=d21 fails=2
+progA red=target: FAIL chain at K = 2 | RESULT progA FAIL red=target fails=1
+progB red=target: FAIL K=2 C lower bound [1.213545483186032882798978777628040498258485194219716451, 1.21354548318603288279897877 | RESULT progB FAIL red=target fails=1

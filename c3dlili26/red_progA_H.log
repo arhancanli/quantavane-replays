@@ -1,0 +1,34 @@
+FAIL K=2 |I| = 2s-1
+FAIL K=2 I+I = Z_Q
+FAIL K=2 x notin I in B+B and B-B
+FAIL K=2 I = -I
+FAIL K=4 |I| = 2s-1
+FAIL K=4 I+I = Z_Q
+FAIL K=4 x notin I in B+B and B-B
+FAIL K=4 I = -I
+FAIL K=6 |I| = 2s-1
+FAIL K=6 I+I = Z_Q
+FAIL K=6 x notin I in B+B and B-B
+FAIL K=6 I = -I
+FAIL (K,d)=(2,1) Lemma 2.5 |(R+R) mod q| = q
+FAIL (K,d)=(2,1) Lemma 2.6 |(R-R) mod q| = 284 vs 283
+instance K=2 d=1 q=300 |A|=108 |A+A|=958 |A-A|=1079 modsum=264 moddiff=284
+FAIL (K,d)=(2,2) Lemma 2.5 |(R+R) mod q| = q
+FAIL (K,d)=(2,2) Lemma 2.6 |(R-R) mod q| = 3328 vs 3311
+instance K=2 d=2 q=3600 |A|=792 |A+A|=12134 |A-A|=13027 modsum=3168 moddiff=3328
+FAIL (K,d)=(2,3) Lemma 2.5 |(R+R) mod q| = q
+FAIL (K,d)=(2,3) Lemma 2.6 |(R-R) mod q| = 39152 vs 38899
+instance K=2 d=3 q=43200 |A|=6480 |A+A|=148890 |A-A|=155367 modsum=38016 moddiff=39152
+FAIL (K,d)=(2,4) Lemma 2.5 |(R+R) mod q| = q
+FAIL (K,d)=(2,4) Lemma 2.6 |(R-R) mod q| = 460912 vs 457319
+instance K=2 d=4 q=518400 |A|=59616 |A+A|=1804218 |A-A|=1835371 modsum=456192 moddiff=460912
+FAIL (K,d)=(4,1) Lemma 2.5 |(R+R) mod q| = q
+FAIL (K,d)=(4,1) Lemma 2.6 |(R-R) mod q| = 3212 vs 3211
+instance K=4 d=1 q=3468 |A|=396 |A+A|=11621 |A-A|=12139 modsum=3288 moddiff=3212
+FAIL (K,d)=(4,2) Lemma 2.5 |(R+R) mod q| = q
+FAIL (K,d)=(4,2) Lemma 2.6 |(R-R) mod q| = 37264 vs 37247
+instance K=4 d=2 q=41616 |A|=2520 |A+A|=143328 |A-A|=144961 modsum=39456 moddiff=37264
+FAIL (K,d)=(6,1) Lemma 2.5 |(R+R) mod q| = q
+FAIL (K,d)=(6,1) Lemma 2.6 |(R-R) mod q| = 46604 vs 46603
+instance K=6 d=1 q=50700 |A|=1548 |A+A|=174403 |A-A|=176339 modsum=49944 moddiff=46604
+RESULT progA FAIL red=H fails=26

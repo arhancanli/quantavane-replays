@@ -1,0 +1,17 @@
+ok   Lemma 4.1 (4.2) mpmath: 2625.17413224771 = 4653/sqrt(pi)
+ok   Lemma 4.1 (4.3) Gauss-Hermite: 69.296464556281 = 49 sqrt2 = 69.296464556282
+ok   Chebyshev table vs direct quadrature at 40 random (a,b): max error 3.6e-14
+Taylor route: c0=11.0756671441949 c2=1.288e-13 c4=2262.741699785 c6=-9.057351e+07
+ok   c0 = phi(0) = 4 pi log(1+sqrt2) = 11.0756671441947
+ok   c2 = 1.3e-13 = 0 (second derivative of phi at 0 vanishes)
+FAIL c4 = 2262.741699785 vs claim 4479.285756556 (fourth derivative 38400 sqrt2, divided by 24)
+ok   c4 > 0: B_K(f_eta,f_eta) > B_K(f_0,f_0) for all small enough eta
+info eta=0.002  direct phi-phi0=+3.139938e-08  c4 eta^4+c6 eta^6=+3.040716e-08
+info eta=0.004  direct phi-phi0=+3.551792e-07  c4 eta^4+c6 eta^6=+2.082728e-07
+info eta=0.006  direct phi-phi0=+1.072254e-06  c4 eta^4+c6 eta^6=-1.293285e-06
+info eta=0.010  direct phi-phi0=+2.056892e-07  c4 eta^4+c6 eta^6=-6.794610e-05
+info eta=0.020  direct phi-phi0=-1.056309e-04  c4 eta^4+c6 eta^6=-5.434666e-03
+info eta=0.030  direct phi-phi0=-5.519663e-04  c4 eta^4+c6 eta^6=-6.419527e-02
+info eta=0.060  direct phi-phi0=-5.220088e-03  c4 eta^4+c6 eta^6=-4.196473e+00
+info eta=0.105  direct phi-phi0=-2.370454e-02  c4 eta^4+c6 eta^6=-1.211021e+02
+RESULT progB FAIL red=coef fails=1
