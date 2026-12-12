@@ -1,0 +1,17 @@
+== PR #694 (1d): witness_c1d_N13107200.i64le.gz (c1d-signed-autocorrelation @ c86fb57), program A then program B
+   (checked against the stated fraction 586826917055601825662775509996937412608/404345822422485251895828402885328699205)
+raw sha256 962f621ae6d416514b274ac04d6f22eec04d4f2ae0f1824b0805df781d9a6e75
+N=13107200 S=224818210567584263225 max|w|=18014398509481984 primes=[4194304001, 3892314113, 3489660929, 3221225473]
+RESULT A 1d: N=13107200 S=224818210567584263225 lag=3817004 max=2798208794858941200555684614166915 bound_equals_claim=True bound<=claim=True
+raw sha256 962f621ae6d416514b274ac04d6f22eec04d4f2ae0f1824b0805df781d9a6e75
+N=13107200 S=224818210567584263225 slot=42 blocks=7x2097152 products=28 mult 203s
+RESULT B 1d: N=13107200 S=224818210567584263225 lag=3817004 max=2798208794858941200555684614166915 sum_ck=S^2 bound_equals_claim=True bound<=claim=True
+== red control 1: entry 1908502 plus 1000000000000000, against the stated fraction
+CONTROL bump 1908502 1000000000000000
+RESULT A 1d: N=13107200 S=224819210567584263225 lag=15015701 max=2832036148392199993661974802701002 bound_equals_claim=False bound<=claim=False
+CONTROL bump 1908502 1000000000000000
+RESULT B 1d: N=13107200 S=224819210567584263225 lag=15015701 max=2832036148392199993661974802701002 sum_ck=S^2 bound_equals_claim=False bound<=claim=False
+== red control 2: the stated fraction with numerator minus one (a claim just below the exact value)
+RESULT A 1d: N=13107200 S=224818210567584263225 lag=3817004 max=2798208794858941200555684614166915 bound_equals_claim=False bound<=claim=False
+RESULT B 1d: N=13107200 S=224818210567584263225 lag=3817004 max=2798208794858941200555684614166915 sum_ck=S^2 bound_equals_claim=False bound<=claim=False
+RESULT: ALL CHECKS PASS (both programs give exactly the stated fraction, the same maximizing knot and the same maximum: 3817004 2798208794858941200555684614166915; two red controls refused by both)
