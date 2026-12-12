@@ -1,0 +1,4 @@
+== check_p0_ab 15 16 17 xi=1/64 red=0
+RESULT check_p0_ab cell 15 16 17 xi=0.0156250000 red=0 elements=4096 disjoint=0 A_P0lo=3.140623708e-04 B2_P0lo=3.141750931e-04 -> PASS
+== check_p0_ab 15 16 17 xi=1/64 red=1
+RESULT check_p0_ab cell 15 16 17 xi=0.0156250000 red=1 elements=4096 disjoint=4096 A_P0lo=3.140623708e-04 B2_P0lo=3.811899951e-04 -> FAIL

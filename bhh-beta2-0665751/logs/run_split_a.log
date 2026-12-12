@@ -1,0 +1,3 @@
+START run_split_a 2026-12-12 19:16:45 +0400
+RESULT combine_a cells=164 certified_gain=1.365727821935e-04 G=Aval+gain>=0.0006701496 B5>=0.6657638566
+END run_split_a 2026-12-12 20:14:30 +0400

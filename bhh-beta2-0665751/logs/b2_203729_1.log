@@ -1,0 +1,3 @@
+SELFTEST lens(closed form) vs triple(Green, huge third disk): max separation -2.33e-18 (<=0 means overlap) max width 2.68e-12 -> OK
+BCELL 15 16 17 PCup=1.5505497408e-03 gain_lo=4.77985955698958944e-06 pairs=60 cum=4.7798595570e-06 sec=182
+BCELL 12 13 14 PCup=2.7468893634e-03 gain_lo=2.81923203678195054e-06 pairs=49 cum=7.5990915938e-06 sec=189
