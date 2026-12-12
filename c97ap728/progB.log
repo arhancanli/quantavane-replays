@@ -1,0 +1,4 @@
+FEAS [True, True, True, True, True, True]
+cells 2056 splits 1472 worst gap [5.2070e-12 +/- 1.61e-17] time 14 s
+TAIL x>=64: |h| <= [1.06689 +/- 1.98e-6]  (TV term [1.06475 +/- 1.51e-6], Si term [0.00214348 +/- 3.74e-9]) OK
+RESULT B PASS 0 failures red=none range [0,64]

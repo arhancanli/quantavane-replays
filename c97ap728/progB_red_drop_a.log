@@ -1,0 +1,5 @@
+FEAS [True, True, True, True, True, True]
+FAIL cell 0 662926300357/22000000000000
+cells 1 splits 1 worst gap None time 0 s
+TAIL x>=64: |h| <= [1.06683 +/- 4.67e-6]  (TV term [1.06475 +/- 1.51e-6], Si term [0.00207684 +/- 4.60e-10]) OK
+RESULT B FAIL 1 failures red=drop_a range [0,64]

@@ -1,0 +1,3 @@
+START progA_lo red drop_a blocks 0-79 tables: loMids 32 e64 64 ngInit 60 deg 21
+blocks 0-79 evals 1495 time 1 s fails [(0, 0), (1, 4), (2, 8), (3, 12), (4, 16), (5, 20)]
+RESULT A-lo FAIL 43 failing blocks red=drop_a

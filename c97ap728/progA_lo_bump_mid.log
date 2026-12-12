@@ -1,0 +1,3 @@
+START progA_lo red bump_mid blocks 0-79 tables: loMids 32 e64 64 ngInit 60 deg 21
+blocks 0-79 evals 1788 time 1 s fails [(1, 5)]
+RESULT A-lo FAIL 1 failing blocks red=bump_mid

@@ -1,0 +1,3 @@
+START progA_lo red none blocks 0-79 tables: loMids 32 e64 64 ngInit 60 deg 21
+blocks 0-79 evals 1756 time 1 s fails []
+RESULT A-lo PASS 0 failing blocks red=none

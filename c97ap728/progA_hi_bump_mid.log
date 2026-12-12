@@ -1,0 +1,3 @@
+START progA_hi red bump_mid chunks 216 cover [320,2048) step 8: True hiMids 32 deg 13
+chunks 216 evals 1755 time 1 s fails [(384, 387)]
+RESULT A-hi FAIL 1 failing chunks cover=True red=bump_mid

@@ -1,0 +1,5 @@
+FEAS [True, True, True, True, True, True]
+FAIL cell 0 662926300357/22000000000000
+cells 1 splits 0 worst gap None time 0 s
+TAIL x>=64: |h| <= [1.06689 +/- 1.98e-6]  (TV term [1.06475 +/- 1.51e-6], Si term [0.00214348 +/- 3.74e-9]) OK
+RESULT B FAIL 1 failures red=lowB range [0,64]

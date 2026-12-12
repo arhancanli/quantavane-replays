@@ -1,0 +1,17 @@
+PARSED M 1532 K 14 DT 1000000000 DP 10000000000000 len t 1533 len p 1533 t0 1000000000 tM 24000000000 p range -29999999999932 9999999998481
+cells 2056 splits 1472 worst gap [5.2070e-12 +/- 1.61e-17] time 10 s
+TAIL x>=64: |h| <= [1.06689 +/- 1.98e-6]  (TV term [1.06475 +/- 1.51e-6], Si term [0.00214348 +/- 3.74e-9]) OK
+RESULT B PASS 0 failures red=none range [0,64]
+RESULT B FAIL 1 failures red=lowB range [0,64]
+RESULT B FAIL 1 failures red=bump_a range [0,64]
+RESULT B FAIL 1 failures red=drop_a range [0,64]
+RESULT A-lo PASS 0 failing blocks red=none
+RESULT A-lo FAIL 20 failing blocks red=lowB
+RESULT A-lo FAIL 43 failing blocks red=drop_a
+RESULT A-lo FAIL 1 failing blocks red=bump_mid
+RESULT A-hi PASS 0 failing chunks cover=True red=none
+RESULT A-hi FAIL 5 failing chunks cover=True red=lowB
+RESULT A-hi FAIL 1 failing chunks cover=True red=bump_mid
+RESULT A-tail PASS red=none
+RESULT A-tail FAIL red=bump_a
+RESULT A-tail FAIL red=bump_p

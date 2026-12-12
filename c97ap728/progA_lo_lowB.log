@@ -1,0 +1,3 @@
+START progA_lo red lowB blocks 0-79 tables: loMids 32 e64 64 ngInit 60 deg 21
+blocks 0-79 evals 1640 time 1 s fails [(0, 0), (1, 4), (2, 8), (3, 12), (4, 16), (5, 20)]
+RESULT A-lo FAIL 20 failing blocks red=lowB
