@@ -1,0 +1,8 @@
+branch 0 K=65 deg=4 table_mismatch=0 wiener=0.999999999996 tail_formula=6.338e-10<=6.340e-10:True circle maxRe=0.847991<=B=0.849991 maxP=1.038742739<=MP=1.039691369 OK
+branch 1 K=62 deg=3 table_mismatch=0 wiener=0.999999999997 tail_formula=1.350e-07<=1.350e-07:True circle maxRe=0.941186<=B=0.943187 maxP=1.058159557<=MP=1.058159557 OK
+branch 2 K=90 deg=4 table_mismatch=0 wiener=0.999999999997 tail_formula=2.989e-07<=2.989e-07:True circle maxRe=0.953090<=B=0.955090 maxP=1.045060489<=MP=1.050689078 OK
+branch 3 K=118 deg=7 table_mismatch=0 wiener=0.999999999996 tail_formula=6.612e-07<=6.612e-07:True circle maxRe=0.960030<=B=0.962030 maxP=1.059637481<=MP=1.059637481 OK
+branch 4 K=40 deg=1 table_mismatch=0 wiener=0.999999999999 tail_formula=4.898e-06<=4.898e-06:True circle maxRe=0.895421<=B=0.897422 maxP=1.035736505<=MP=1.035736505 OK
+branch 5 K=225 deg=19 table_mismatch=0 wiener=0.999857854532 tail_formula=7.393e-03<=7.393e-03:True circle maxRe=0.972603<=B=0.974603 maxP=1.060987821<=MP=1.064651743 OK
+branch 6 K=175 deg=17 table_mismatch=0 wiener=0.999998078342 tail_formula=4.023e-04<=4.023e-04:True circle maxRe=0.976295<=B=0.978295 maxP=1.041488058<=MP=1.045017521 OK
+RESULT B realRho branches 0-6: ALL OK
