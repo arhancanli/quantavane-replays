@@ -1,0 +1,8 @@
+FAIL shard c2_r_ok
+FAIL shard c2_l_ok
+FAIL shard c_tail_0n_ok
+FAIL shard c_tail_0p_ok
+FAIL shard c_tail_2n_ok
+FAIL shard c_tail_2p_ok
+leaves [(('aux', 5), 25), (('ext', 4), 2883), (('ext', 5), 15), (('ext', 6), 14793), (('slide', 6), 437), (('slide', 7), 416), (('slide', 8), 12537)] shards 171 singles [True, True, True, True, True]
+RESULT A FAIL 6 failures 6 s

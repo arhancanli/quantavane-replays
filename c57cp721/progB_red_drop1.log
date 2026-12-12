@@ -1,0 +1,3 @@
+FAIL decode ext01_0_ok
+M in [5.401326235624149, 5.401326235624149] leaves [(('aux', 5), 289), (('ext', 4), 2663), (('ext', 5), 15), (('ext', 6), 14195), (('slide', 6), 437), (('slide', 7), 416), (('slide', 8), 12537)] bisections {'bisect': 19880} singles [True, True, True, True, True]
+RESULT B FAIL 1 failures 36 s
