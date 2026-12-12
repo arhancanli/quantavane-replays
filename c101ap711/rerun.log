@@ -1,0 +1,22 @@
+528a6d94c09ef7d78cb65be704b99fa2111137f9e2b4e29694e7531fe1569b8b  /var/folders/qk/0lc9wn8s1cjb65x50t0gn3km0000gn/T//c101a-ab671374/certificate.json
+b781dc7314a14406f854f5c0f2771a5125b42255c344de4f4304e97578697837  /var/folders/qk/0lc9wn8s1cjb65x50t0gn3km0000gn/T//c101a-ab671374/PROOF.md
+RESULT A-consts PASS red=None 39 conditions, 0 failed
+RESULT B-consts PASS red=None 33 conditions, 0 failed
+RESULT A-ident PASS red=None 10 identities, 0 failed
+RESULT B-ident PASS red=None 7 identities (151203 grid points), 0 failed
+RESULT A-consts FAIL red=tau 39 conditions, 2 failed
+RESULT B-consts FAIL red=tau 33 conditions, 1 failed
+RESULT A-consts FAIL red=Y 39 conditions, 3 failed
+RESULT B-consts FAIL red=Y 33 conditions, 3 failed
+RESULT A-consts FAIL red=loss 39 conditions, 1 failed
+RESULT B-consts FAIL red=loss 33 conditions, 1 failed
+RESULT A-consts FAIL red=P 39 conditions, 1 failed
+RESULT B-consts FAIL red=P 33 conditions, 1 failed
+RESULT A-consts FAIL red=stab 39 conditions, 1 failed
+RESULT B-consts FAIL red=stab 33 conditions, 1 failed
+RESULT A-consts FAIL red=q 39 conditions, 1 failed
+RESULT B-consts FAIL red=q 33 conditions, 1 failed
+RESULT A-ident FAIL red=slope 10 identities, 1 failed
+RESULT B-ident FAIL red=slope 7 identities (151203 grid points), 1 failed
+RESULT A-ident FAIL red=cut 10 identities, 1 failed
+RESULT B-ident FAIL red=cut 7 identities (151203 grid points), 1 failed
