@@ -1,0 +1,2 @@
+selftest A: 151/151 random profiles, NTT+CRT T(k) == brute force O(N^2), all shifts
+RESULT A SELFTEST PASS
