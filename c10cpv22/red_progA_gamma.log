@@ -1,0 +1,24 @@
+PASS ln2 bracket
+PASS 2^0.71 brackets: integer-root method and exp-series method overlap
+PASS v1 identity 4/27 - q^2(1-q) = (q-2/3)^2(q+1/3)
+PASS v1 min D1^2 = 27/2 = (3 sqrt(3/2))^2
+PASS v1 constant 3 sqrt(3/2) in table 3.674235 (6 dp) : 3.674234614175
+PASS v1 claimed constant >= true min (claim 3.674235)
+PASS v1 optimal eta^2 = a/b = 2/3 (paper prints eta = sqrt(3/2): typo)
+INFO v1 at printed eta=sqrt(3/2): (a/eta+b eta)^2 = 507/32 -> 3.980421; printed "2 sqrt(3n/2)" = 2.449490 < true min 3.674235 (typo; theorem 3 sqrt(3n/2) correct)
+PASS v2 certificate D2(0.71) <= 4.10 : D2(0.71) <= 4.08984642
+PASS v2 bound 4.1 also holds at q=0.71 : D2 >= 4.089846
+PASS bracket h'(2/3)>0>h'(0.99)
+PASS q* bracket [a,b] width < 1e-9, h'(a)>0>h'(b) : q* in [0.7138615006, 0.7138615006]
+PASS v2 min_q D2 enclosure, and <= 4.1, q* ~ 0.71 : min D2 in [4.089601818, 4.089601818] at q* in [0.7138615,0.7138615]
+INFO doubling factor: v2/v1 at own optima = 1.113049 (the erratum is the (2n)^{1-q} initial term)
+PASS sum_{k<=4000} k^{-1/2} <= 1 * n^q/q (q=1/2) : sum <= 125.038657, n^q/q = 126.491106
+PASS Abel summation step (200 exact random b_k<=k, decreasing weights)
+PASS printed closed form of f = definition for i <= k-1
+INFO printed closed form gives weights > 1 for i >= k (definition: 1): True
+PASS printed sqrt(g)-1/sqrt(g)+1/(4 g^1.5) = g^{-3/2}(g-1/2)^2
+PASS d/dg[g^{q-2}(g-1/2)^2] = g^{q-3}(g-1/2)(q g + 1 - q/2) (bilinear identity)
+FAIL max of g^{q-2}(g-1/2)^2 on [1/2,1] (at g=1) <= 6/25
+PASS l = k: W/k = 1/4 + O(1/k) : W/k = 0.251500
+FINDING Lemma 4.6 step "max at gamma in [1/2,1]": at q=0.71, l=2k=2000 the definition gives f(z_l)/k^{q-1} >= 0.511802 > 1/4 (proved exactly: True)
+RESULT progA REFUSED: max of g^{q-2}(g-1/2)^2 on [1/2,1] (at g=1) <= 6/25 [red=gamma]

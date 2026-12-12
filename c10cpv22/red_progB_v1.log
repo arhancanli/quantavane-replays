@@ -1,0 +1,15 @@
+PASS v1 argmin q* = 2/3 : 0.66666666666666666667
+PASS v1 min = 3 sqrt(3/2) (enclosure contains it, width < 1e-40) : 3.67423461417477
+FAIL v1 table value 3.67 agrees to 6 dp
+PASS v1 edges (q<0.02 or q>0.98) cannot beat the min
+PASS v2 argmin q* ~ 0.71 : 0.713861500588965
+PASS v2 min_q D2 <= 4.1 : min D2 in [4.08960181845889, 4.08960181845889]
+PASS v2 edges cannot beat the min
+PASS v2 bound 4.1 holds at the printed q = 0.71 : D2(q) in [4.089846417, 4.089846417]
+PASS eta optimum: a/eta + b eta = 2 sqrt(ab) = D2(q)
+PASS sum_{k<=n} k^{q-1} <= 1 n^q/q (6 q, n up to 1e12, Hurwitz zeta, direct sum at 1e4) : least margin 0.010101
+PASS l = k: f(z_k)/k^{q-1} = 1/4 + O(1/k) : 0.2515
+PASS max over k/2 <= l <= k of f(z_l)/k^{q-1} <= 0.252 : 0.2515
+FINDING Lemma 4.6: for l > k (more rows than active coordinates) f(z_l)/k^{q-1} exceeds 1/4: l=2k -> [0.511802, 0.511802]; max over l in [k,8k] ~ 0.54691 at l/k = 3.35
+INFO lemma conclusion on 3000 instances (k=12, l in [k,4k], incl. z_l and repeated bases): max lambda_2nd-smallest / k^{q-2} = 1.000000000000 (<= 1 up to rounding; equality at l = k with orthonormal u: statement holds there)
+RESULT progB REFUSED: v1 table value 3.67 agrees to 6 dp [red=v1]
