@@ -1,0 +1,120 @@
+# results/c89p697.txt: record of the checks of run_all.sh, Saturday 12 December 2026 (+0400), one shared Mac.
+# The one-command run (./run_all.sh) was stopped twice by the shared machine's memory governor, a watchdog that kills
+# the largest process of the lab when other jobs (Lean builds) hold memory. The same commands were therefore run in
+# pieces; every piece below ran the committed files (SHA-256 under '== code') unless marked otherwise.
+
+## Part 1 (04:59-05:11): code hashes, certificate, self-tests, program A on the certificate
+#### part 1 START Sat Dec 12 04:59:54 +04 2026
+== code
+eb3fbbdbd20ae33878fb59572e92029f1b309cbcc5e5791d9fc9a8549218ce4d  prog_a.py
+c378f6ecaf7722ce48ef9616f448ba8aa9925e9b7fe574da13f2a1922aa2216a  prog_b.c
+f2efeee663d89df703fbe9d4c955c91091ea8f34dddf449be64067b96f72bddc  b_check.py
+c8147069d8c584865b5c4cbe50e8b327165279a1bd8f72580eba24e62a1f57ae  brute.py
+b8d62c15f9bdcc9cda7e3610b76194e5f5f365fa130de9264581fbc940ded4a2  make_controls.py
+5803e62f9e4fd515e45292e3c2f4dea08cd15886bc502365d8336a2cf628ca8d  export_b.py
+== certificate
+e4d5bdc7354c459ba86031847f290802dabd7769ef77b91ee63004b6ac0e8222  ./certs/pr697/cert_c89a_k4_ub.json.gz
+== self-tests (brute force over every 4-tuple)
+instance c9_12 m 27 brute N 1003562312495872
+instance twoK4 m 24 brute N 933530563700736
+instance K5 m 20 brute N 124078288605312
+selftest c9_12 RESULT A PASS (15 primes, 0s)
+selftest c9_12 RESULT B PASS (11 primes, 0s)
+selftest twoK4 RESULT A PASS (15 primes, 0s)
+selftest twoK4 RESULT B PASS (11 primes, 0s)
+selftest K5 RESULT A PASS (15 primes, 0s)
+selftest K5 RESULT B PASS (11 primes, 0s)
+== program A on the certificate
+A schema violations 0
+A p=2097143 N mod p=568084 target mod p=568084 ok  (17s)
+A p=2097133 N mod p=1825225 target mod p=1825225 ok  (33s)
+A p=2097131 N mod p=673967 target mod p=673967 ok  (50s)
+A p=2097097 N mod p=2012363 target mod p=2012363 ok  (66s)
+A p=2097091 N mod p=916057 target mod p=916057 ok  (83s)
+A p=2097083 N mod p=43438 target mod p=43438 ok  (100s)
+A p=2097047 N mod p=1847396 target mod p=1847396 ok  (267s)
+A p=2097041 N mod p=1121146 target mod p=1121146 ok  (285s)
+A p=2097031 N mod p=1620 target mod p=1620 ok  (303s)
+A p=2097023 N mod p=1431800 target mod p=1431800 ok  (570s)
+A p=2097013 N mod p=558820 target mod p=558820 ok  (588s)
+#### part 1 END Sat Dec 12 05:11:11 +04 2026
+
+# Program A above was killed by the governor at 05:11 after 11 of its 15 residues had matched (schema: 0 violations).
+# Program A's complete run on the certificate is the one below, 03:01-03:06 the same day. Its file differs from the
+# committed prog_a.py only by the schema check (schema_violations and its call, 17 lines) added at 03:03; the
+# counting code is identical.
+
+## Program A, complete run on the certificate (03:01-03:06)
+START A Sat Dec 12 03:01:28 +04 2026
+A p=2097143 N mod p=568084 target mod p=568084 ok  (19s)
+A p=2097133 N mod p=1825225 target mod p=1825225 ok  (38s)
+A p=2097131 N mod p=673967 target mod p=673967 ok  (59s)
+A p=2097097 N mod p=2012363 target mod p=2012363 ok  (78s)
+A p=2097091 N mod p=916057 target mod p=916057 ok  (96s)
+A p=2097083 N mod p=43438 target mod p=43438 ok  (114s)
+A p=2097047 N mod p=1847396 target mod p=1847396 ok  (134s)
+A p=2097041 N mod p=1121146 target mod p=1121146 ok  (155s)
+A p=2097031 N mod p=1620 target mod p=1620 ok  (174s)
+A p=2097023 N mod p=1431800 target mod p=1431800 ok  (192s)
+A p=2097013 N mod p=558820 target mod p=558820 ok  (210s)
+A p=2096993 N mod p=610831 target mod p=610831 ok  (232s)
+A p=2096987 N mod p=730623 target mod p=730623 ok  (252s)
+A p=2096971 N mod p=797390 target mod p=797390 ok  (273s)
+A p=2096959 N mod p=772002 target mod p=772002 ok  (294s)
+A N = 43133078093193858132940512814247320603077851983207056817218843229588995277024
+A c4 = 1347908690412308066654391025445228768846182874475220525538088850924656102407/44723324857499088630017415751205910180002103085636290898536363352672413155328
+A c4 ~ 3013883012291950177e-20
+A N equals claimed fraction: True; check primes 2096971,2096959: [797390, 772002]
+A c4 < 0.0301388301229196: True
+RESULT A PASS (15 primes, 294s)
+EXIT A 0 Sat Dec 12 03:06:22 +04 2026
+
+## Part 2 (05:05-05:10): program B on the certificate
+#### part 2 START Sat Dec 12 05:05:57 +04 2026
+== program B on the certificate
+B schema violations 0
+B 11 orbits, sizes sum 64: 0(x1) 1(x6) 3(x12) 7(x4) 11(x4) 12(x3) 13(x12) 15(x12) 30(x3) 31(x6) 63(x1)
+B p=536870909 N mod p=373003172 target mod p=373003172
+B p=536870879 N mod p=341733336 target mod p=341733336
+B p=536870869 N mod p=373648702 target mod p=373648702
+B p=536870849 N mod p=354495785 target mod p=354495785
+B p=536870839 N mod p=52730278 target mod p=52730278
+B p=536870837 N mod p=178832855 target mod p=178832855
+B p=536870819 N mod p=414688245 target mod p=414688245
+B p=536870813 N mod p=437553661 target mod p=437553661
+B p=536870791 N mod p=43733061 target mod p=43733061
+B p=536870779 N mod p=80193701 target mod p=80193701
+B p=536870767 N mod p=151060635 target mod p=151060635
+B N = 43133078093193858132940512814247320603077851983207056817218843229588995277024
+B c4 = 1347908690412308066654391025445228768846182874475220525538088850924656102407/44723324857499088630017415751205910180002103085636290898536363352672413155328
+B N equals target: True; check prime 536870767: True
+B c4 < 0.0301388301229196: True
+RESULT B PASS (11 primes, 246s)
+#### part 2 END Sat Dec 12 05:10:04 +04 2026
+
+## Red controls (make_controls.py output regenerated 04:56 and identical, after decompression, to the earlier copy)
+START ctrl_fg Sat Dec 12 04:56:13 +04 2026
+e4d5bdc7354c459ba86031847f290802dabd7769ef77b91ee63004b6ac0e8222  ./certs/pr697/cert_c89a_k4_ub.json.gz
+ctrl_asym F[0][0][0][0] +1 on one side only (transpose symmetry broken)
+ctrl_W W_q[0][0] <-> W_q[1][0] swapped (W_sum unchanged)
+ctrl_claim claimed numerator - 1
+regen ctrl_F 04ff4f79d67aad62 run1 04ff4f79d67aad62 SAME
+regen ctrl_W 091301a6529c823a run1 091301a6529c823a SAME
+regen ctrl_asym 28c450720b8e4bec run1 28c450720b8e4bec SAME
+regen ctrl_claim 742e20f0abdbae6d run1 742e20f0abdbae6d SAME
+control ctrl_F RESULT A FAIL (2 primes, 32s)
+control ctrl_W RESULT A FAIL (2 primes, 33s)
+control ctrl_claim RESULT A FAIL (2 primes, 33s)
+control ctrl_W RESULT B FAIL (2 primes, 46s)
+RESULT ctrl_fg done Sat Dec 12 04:58:58 +04 2026
+#### part 3b START Sat Dec 12 05:10:46 +04 2026 (the four controls not yet run with the current code)
+control ctrl_asym RESULT A FAIL (schema)
+control ctrl_F RESULT B FAIL (2 primes, 48s)
+control ctrl_asym RESULT B FAIL (schema)
+control ctrl_asym RESULT B FAIL (2 primes, 1s)
+control ctrl_claim RESULT B FAIL (2 primes, 45s)
+#### part 3b END Sat Dec 12 05:12:21 +04 2026
+
+## Summary: self-tests 6/6 (A and B match brute force on three instances); program B PASS (11/11 residues, CRT
+## numerator equals the stated fraction); program A PASS (15/15, complete run 03:06; committed version 11/15 before the kill);
+## red controls refused 8/8 (A and B on ctrl_F, ctrl_asym, ctrl_W, ctrl_claim). Tracebacks: 0.
