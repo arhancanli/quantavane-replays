@@ -1,0 +1,24 @@
+table sha256 42e835da0ba72e4d
+ok   H9(0)=0 and H9(e_i)=1 for all 9 i (s(H9,0)=9)
+ok   deg H9 = 4 (claim 4)
+ok   weight 224 (claim 224)
+ok   126 monomials, coefficients in [-1, 1] (claim 126, all +-1)
+     monomials by degree 0..9: [0, 9, 36, 52, 29, 0, 0, 0, 0, 0]
+ok   max sensitivity 9, attained at 1 input(s) (claim 9, unique at 0)
+     |W| H9: [(0, 460), (64, 48), (128, 4)]  g.g: [(0, 475), (64, 28), (128, 9)]  weight g.g 288
+ok   spectra as stated; they differ, so H9 is not equivalent to g.g (|W| multiset is invariant under input flips, permutations, output complement)
+ok   g and h formulas are Boolean-valued on {0,1}^n
+     inner x: n=1 deg=1 normalized=True
+     inner g: n=3 deg=2 normalized=True
+     inner h: n=6 deg=6 normalized=True
+     inner H9: n=9 deg=4 normalized=True
+FAIL x, g, h: degrees 1,2,3, all normalized (f(0)=0, f(e_i)=1)
+ok   F5 = H9(g,g,x^7): n=13, deg by full 2^13 Mobius 5, lemma 5, normalized (B_5 >= 13)
+FAIL F6 = g(h,h,h): n=18, deg by full 2^18 Mobius 12, lemma 6, normalized
+FAIL B_13 >= 60: H9(H9,H9,h,h,h,h,h,h,h) on N=60 bits, exact degree 24, s(F,0)=60
+FAIL B_14 >= 68: H9(F5,F5,h,h,h,h,h,h,h) on N=68 bits, exact degree 24, s(F,0)=68
+FAIL B_16 >= 84: H9(F6,F6,H9,H9,h,h,h,h,h) on N=84 bits, exact degree 30, s(F,0)=84
+     g.g outer over library, deg <= 13: best s = 57
+     g.g outer over library, deg <= 14: best s = 63
+     g.g outer over library, deg <= 16: best s = 81
+RESULT prog_a REFUSED (5 failed)

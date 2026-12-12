@@ -1,0 +1,15 @@
+table sha256 42e835da0ba72e4d
+ok   our 126 coefficients equal the 126 listed terms of h9Terms
+ok   deg H9 = 4
+ok   weight 224, 126 monomials, values [-1, 1]
+ok   s(H9,0)=9, s(H9)=9, #argmax=1
+ok   direct |W| spectra [(0, 460), (64, 48), (128, 4)] vs g.g [(0, 475), (64, 28), (128, 9)]
+ok   h polynomial is 0/1-valued
+ok   x: n=1, deg <= 1 (block bound) and = 1 (top coeff of P(ty) nonzero), Boolean eval: F(0)=0, all 1 unit flips -> s(F,0)=1; poly==tree on 60 random points: True; claim deg<=1, s>=1
+ok   g: n=3, deg <= 2 (block bound) and = 2 (top coeff of P(ty) nonzero), Boolean eval: F(0)=0, all 3 unit flips -> s(F,0)=3; poly==tree on 60 random points: True; claim deg<=2, s>=3
+ok   h: n=6, deg <= 3 (block bound) and = 3 (top coeff of P(ty) nonzero), Boolean eval: F(0)=0, all 6 unit flips -> s(F,0)=6; poly==tree on 60 random points: True; claim deg<=3, s>=6
+ok   H9: n=9, deg <= 4 (block bound) and = 4 (top coeff of P(ty) nonzero), Boolean eval: F(0)=0, all 9 unit flips -> s(F,0)=9; poly==tree on 60 random points: True; claim deg<=4, s>=9
+ok   F5=H9(g,g,x^7): n=13, deg <= 5 (block bound) and = 5 (top coeff of P(ty) nonzero), Boolean eval: F(0)=0, all 13 unit flips -> s(F,0)=13; poly==tree on 60 random points: True; claim deg<=5, s>=13
+ok   F6=g(h,h,h): n=18, deg <= 6 (block bound) and = 6 (top coeff of P(ty) nonzero), Boolean eval: F(0)=0, all 18 unit flips -> s(F,0)=18; poly==tree on 60 random points: True; claim deg<=6, s>=18
+FAIL B_13 >= 61: n=60, deg <= 13 (block bound) and = 13 (top coeff of P(ty) nonzero), Boolean eval: F(0)=0, all 60 unit flips -> s(F,0)=60; poly==tree on 60 random points: True; claim deg<=13, s>=61
+RESULT prog_b REFUSED (1 failed)
