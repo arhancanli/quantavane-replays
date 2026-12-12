@@ -1,0 +1,3 @@
+leaf 3 [3/2500,1/400] N=283 PD=True min pivot 3.3606e+25 hlb rhs 0.380667085501 margin 3.084e-05 w12 16845510122264 consts==l3M sha d5c6146be4e7de73 1494.3s
+cover of leaves 3: [3/2500, 1/400]
+RESULT A PASS 0 failures mode=green leaves=[3]

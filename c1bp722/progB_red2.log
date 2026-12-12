@@ -1,0 +1,5 @@
+FAIL leaf 10: leaf inequality 0.39317372179860016 !< 0.39317372179860016
+leaf 10 N=63 PD=True rounds=1 max offdiag/diag 9.905e-07 rhs 0.393173721799 margin 1.254e-02 sha eaa657386fd50b36 0.1s
+FAIL leaf 9: leaf inequality 0.4080488892996601 !< 0.4080488892996601
+leaf 9 N=83 PD=True rounds=1 max offdiag/diag 1.847e-07 rhs 0.408048889300 margin 2.741e-02 sha 9f6f35c70db4d4a8 0.2s
+RESULT B FAIL 2 failures mode=red2 leaves=[10, 9]

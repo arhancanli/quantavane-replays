@@ -1,0 +1,6 @@
+FAIL leaf 10: hlb target 0.393173721799 !< 0.393173721799
+leaf 10 [4/25,27/100] N=63 PD=True min pivot 2.9459e+17 hlb rhs 0.393173721799 margin 1.254e-02 w12 5283132253972 consts==l10M sha eaa657386fd50b36 0.9s
+FAIL leaf 9: hlb target 0.408048889300 !< 0.408048889300
+leaf 9 [2/25,4/25] N=83 PD=True min pivot 5.3162e+16 hlb rhs 0.408048889300 margin 2.741e-02 w12 2341887655828 consts==l9M sha 9f6f35c70db4d4a8 3.0s
+cover of leaves 9,10: [2/25, 27/100]
+RESULT A FAIL 2 failures mode=red2 leaves=[10, 9]

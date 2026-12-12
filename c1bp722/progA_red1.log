@@ -1,0 +1,6 @@
+FAIL leaf 10: leading minor 0 = negative -> M_int not positive definite
+leaf 10 [4/25,27/100] N=63 PD=False min pivot -2.3260e+24 hlb rhs 0.397770238209 margin 1.713e-02 w12 5283132253972 consts DIFFER from l10M sha 2a3e207ba58d7468 0.0s
+FAIL leaf 9: leading minor 0 = negative -> M_int not positive definite
+leaf 9 [2/25,4/25] N=83 PD=False min pivot -1.8847e+23 hlb rhs 0.412958198767 margin 3.232e-02 w12 2341887655828 consts DIFFER from l9M sha 26bb4fa722165d11 0.0s
+cover of leaves 9,10: [2/25, 27/100]
+RESULT A FAIL 2 failures mode=red1 leaves=[10, 9]

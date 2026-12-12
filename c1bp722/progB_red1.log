@@ -1,0 +1,3 @@
+FAIL leaf 10: nonpositive diagonal
+FAIL leaf 9: nonpositive diagonal
+RESULT B FAIL 2 failures mode=red1 leaves=[10, 9]

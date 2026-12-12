@@ -1,0 +1,4 @@
+leaf 4 [1/400,1/200] N=223 PD=True min pivot 1.0720e+22 hlb rhs 0.380779048555 margin 1.428e-04 w12 13220072946976 consts==l4M sha 972be2a2c271a658 453.4s
+cover of leaves 4: [1/400, 1/200]
+RESULT A PASS 0 failures mode=green leaves=[4]
+perl -e 'alarm 520; exec @ARGV' ~/quantavane-engine/.venv/bin/python -I  4  270.13s user 2.20s system 60% cpu 7:33.68 total
